@@ -1,0 +1,3 @@
+- Baby blue refill
+- Milky pink with spool
+- Pure white with spool
