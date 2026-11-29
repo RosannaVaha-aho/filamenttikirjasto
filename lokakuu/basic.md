@@ -1,0 +1,8 @@
+- Cyan with spool
+- Black with spool
+- Jade White with spool
+- Sunflower yellow with spool
+- Mistletoe green refill
+- Pink refill
+- Pumpking orange with spool
+- Bambu green with spool
