@@ -1,0 +1,8 @@
+- Bambu green refill
+- Cyan refill
+- Maroon red refill
+- Red with spool
+- Magenta refill
+- Gray with spool
+- Jade white refill
+- Black refill
